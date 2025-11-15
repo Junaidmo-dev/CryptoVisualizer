@@ -24,3 +24,17 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+@font-face {
+  font-family: 'Gilroy';
+  src: url('../public/fonts/Gilroy-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+
+}
+.use-gilroy-font {
+  font-family: 'Gilroy', sans-serif;
+  /* Optional: Ensure you use the correct weight you defined (500) */
+  font-weight: 500; 
+}
+
